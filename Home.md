@@ -4,15 +4,18 @@
 **The solution:** a shared list that is not specific to any project or person and may be added to and maintained by anyone due to being hosted on a collaborative platform rather than a single forum. Any and all versions of this list may be rehosted in any way, though ideally only if the main branch stagnates.
 
 # Plans
-#### The immediate plan: input and categorise the most current lists for BG1EE+SoD and BG2EE that contain EET support into the shared list (see projects).
+#### The immediate plan
+Input and categorise the most current lists for BG1EE+SoD and BG2EE that contain EET support into the shared list (see projects).
 
-#### The long-term plan: collate and organise every mod for IE games in existence in a single place using volunteers from different communities.
+#### The long-term plan
+Collate and organise every mod for IE games in existence in a single place using volunteers from different communities.
 
 * **Currently active communities**: [Gibberlings 3](https://www.gibberlings3.net/), [Pocket Plane Group](https://www.pocketplane.net/) , [Spellhold Studios](http://www.spellholdstudios.net/), [Beamdog Forums](https://forums.beamdog.com/categories/general-modding), [Weasel Mods](https://weaselmods.net/), [BGForge](https://bgforge.net/) _contributions welcome_
 
 * **Currently inactive communities**: _contributions welcome_
 
-#### Possible future scope expansion: provide a simple overview of the install order of mods and conflict resolution between them.
+#### Possible future scope expansion
+Provide a simple overview of the install order of mods and conflict resolution between them.
 
 * **Applications to manage automatic installation of multiple mods**: [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) (currently active, have to manually organise mods) , [BWS](https://github.com/BigWorldSetup/BigWorldSetup) (archived, contains mod groups in Game.ini files)
 
@@ -59,3 +62,8 @@ Check that the mod link is alive, write a one to two sentence description of it,
 * UI - skins and changes for the user interface
 
 * Localisation - lists to national fansites and/or lists (mod localisation status may be denoted by TBD symbol in its entry)
+
+# F.A.Q.
+**Can I use this list to create my own (e.g. as part of creating an install order) to my own preference?** By all means, though it would be nice if any general information (e.g. current mod links if some turned out to be broken) was also added back into this list.
+
+**Why isn't [EE/EET MOD INSTALL TOOL](https://github.com/EE-Mod-Setup/EE-Mod-Setup) included as an option for multiple mod installation?** It contains specialised versions of mods that are unsupported by their authors.
