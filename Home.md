@@ -1,94 +1,61 @@
-Welcome to the Sigil wiki!
-# test header
+# Background information
+**The problem:** over the decades, disparate modding communities for [Infinity Engine games](https://en.wikipedia.org/wiki/Category:Infinity_Engine_games) have produced hundreds of mods. There is currently no easy way to see every mod available for any particular game and what that mod does. Past efforts to collate and organise them were either parts of specific projects or undertaken by individuals for their own runs and are thus quickly outdated due to losing the projects' maintainers or individuals' interest.
 
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
+**The solution:** a shared list that is not specific to any project or person and may be added to and maintained by anyone due to being hosted on a collaborative platform rather than a single forum. Any and all versions of this list may be rehosted in any way, though ideally only if the main branch stagnates.
 
-1
-1
-1
-1
-11
-1
-1
+# Plans
+#### The immediate plan: input and categorise the most current lists for BG1EE+SoD and BG2EE that contain EET support into the shared list (see projects).
 
-1
-11
-1
-1
-1
-1
+#### The long-term plan: collate and organise every mod for IE games in existence in a single place using volunteers from different communities.
 
+* **Currently active communities**: [Gibberlings 3](https://www.gibberlings3.net/), [Pocket Plane Group](https://www.pocketplane.net/) , [Spellhold Studios](http://www.spellholdstudios.net/), [Beamdog Forums](https://forums.beamdog.com/categories/general-modding), [Weasel Mods](https://weaselmods.net/), [BGForge](https://bgforge.net/) _contributions welcome_
 
+* **Currently inactive communities**: _contributions welcome_
 
+#### Possible future scope expansion: provide a simple overview of the install order of mods and conflict resolution between them.
 
+* **Applications to manage automatic installation of multiple mods**: [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) (currently active, have to manually organise mods) , [BWS](https://github.com/BigWorldSetup/BigWorldSetup) (archived, contains mod groups in Game.ini files)
 
+* **Reports of successful installs of multiple mods**: [EET by Cahir](https://www.gibberlings3.net/forums/topic/31281-cahirs-eet-epic-run-mod-order-help-request/), [EET by Caedwyr](https://www.gibberlings3.net/forums/topic/31370-back-for-another-playthrough/), [EET by 4udr4n](https://www.gibberlings3.net/forums/topic/31340-4udr4ns-eet-pi-multi-install/), [BG2EE by subtedoctor](https://www.gibberlings3.net/forums/topic/31345-yet-another-thread-about-a-big-bg2ee-install/) _contributions welcome_
 
+# Methodology
+Step-by-step guide yet to be written, but basically just edit the README.md and create a pull request, see example of [Awesome lists](https://github.com/sindresorhus/awesome)
 
+### Adding a new mod
+Check that the mod link is alive, write a one to two sentence description of it, last year it was updated if possible and stick it under the game it is for, then its category. The description should be light on adjectives and heavy on quantifiers. The category may be carried over from BWS. The way to denote EET compatibility is TBD.
 
+### The current list of categories:
 
+* Tools - things that are needed for mod functionality
 
+* Big Mods - contain multitudes, conflict lots
 
+* NPCs - anything that adds a new companion 
 
+* NPC extensions - modifications to existing companions
 
+* Quests
 
+* Kits
 
+* Items
 
+* Spells
 
+* Tactical - combat-focused
 
+* Crossmods - new content that also requires other mods 
 
+* Corrections- specifically emendations rather than changes
 
+* Tweaks - anything that modifies existing content, be it from vanilla or other mods 
 
+* AI scripts
 
+* Portraits
 
+* Sound sets
 
+* UI - skins and changes for the user interface
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Test footer
+* Localisation - lists to national fansites and/or lists (mod localisation status may be denoted by TBD symbol in its entry)
