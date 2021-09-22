@@ -25,7 +25,7 @@ Provide a simple overview of the install order of mods and conflict resolution b
 Step-by-step guide yet to be written, but basically just edit the README.md and create a pull request, see example of [Awesome lists](https://github.com/sindresorhus/awesome)
 
 ### Adding a new mod
-Check that the mod link is alive, write a one to two sentence description of it, last year it was updated if possible and stick it under the game it is for, then its category. The description should be light on adjectives and heavy on quantifiers. The category may be carried over from BWS. The way to denote EET compatibility is TBD.
+Check that the mod link is alive, write a one to two sentence description of it, and stick it under the game it is for, then its category. The description should be light on adjectives and heavy on quantifiers. The category may be carried over from BWS. The way to denote EET compatibility is TBD.
 
 ### The current list of mod categories
 
