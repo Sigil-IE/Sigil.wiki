@@ -47,7 +47,7 @@ Check that the mod link is alive, write a one to two sentence description of it,
 * Sound
 * UI - skins and changes for the user interface
 
-* Localisation - lists to national fansites and/or lists (mod localisation status may be denoted by TBD symbol in its entry)
+* Localisation - links to national fansites and/or translated mod lists (mod localisation status may be denoted by TBD symbol in its entry)
 
 # F.A.Q.
 **Can I use this list to create my own (e.g. as part of creating an install order) to my own preference?** By all means, though it would be nice if any general information (e.g. current mod links if some turned out to be broken) was also added back into this list.
