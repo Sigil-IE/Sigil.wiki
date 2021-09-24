@@ -57,7 +57,7 @@ Check that the mod link is alive, write a one to two sentence description of it,
 
 * Portraits
 
-* Sound sets
+* Sound
 
 * UI - skins and changes for the user interface
 
