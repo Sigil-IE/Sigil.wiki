@@ -30,36 +30,21 @@ Check that the mod link is alive, write a one to two sentence description of it,
 ### The current list of mod categories
 
 * Tools - things that are needed for mod functionality
-
 * Big Mods - contain multitudes, conflict lots
-
 * NPCs - anything that adds a new companion 
-
 * NPC extensions - modifications to existing companions
-
 * Quests
-
 * Kits
-
 * Items
-
 * Spells
-
 * Tactical - combat-focused
-
-* Crossmods - new content that also requires other mods 
-
+* Crossmods - new content that also requires other mods
 * Corrections- specifically emendations rather than changes
-
 * Tweaks - anything that modifies existing content, be it from vanilla or other mods 
 * Graphics
-
 * AI scripts
-
 * Portraits
-
 * Sound
-
 * UI - skins and changes for the user interface
 
 * Localisation - lists to national fansites and/or lists (mod localisation status may be denoted by TBD symbol in its entry)
