@@ -52,6 +52,7 @@ Check that the mod link is alive, write a one to two sentence description of it,
 * Corrections- specifically emendations rather than changes
 
 * Tweaks - anything that modifies existing content, be it from vanilla or other mods 
+* Graphics
 
 * AI scripts
 
