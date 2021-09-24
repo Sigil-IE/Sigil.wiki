@@ -28,7 +28,7 @@ Step-by-step guide yet to be written, but basically just edit the README.md and 
 Check that the mod link is alive, write a one to two sentence description of it, and stick it under the game it is for, then its category. The category may be carried over from BWS. The description should be light on adjectives and heavy on quantifiers. Match this template, omitting alternative download locations or forums or sites as needed. Underscores are purely for ease of selection, Title Case is prescriptive.
 
 ```markdown
-[Mod_Name](main_direct_download_link) [Short_Name_For_Alternative_Download_Location](alternative_direct_download link) by **Author_Name** *Description_of_the_mod* [Forum](link_to_the_mod's_forum_page) [Site](link_to_the_page_for_the_mod) `technical_information_such_as_EET_compatibility`
+* [Mod_Name](main_direct_download_link) [Short_Name_For_Alternative_Download_Location](alternative_direct_download link) by **Author_Name** *Description_of_the_mod* [Forum](link_to_the_mod's_forum_page) [Site](link_to_the_page_for_the_mod) `technical_information_such_as_EET_compatibility`
 ```
 
 
