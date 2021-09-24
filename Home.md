@@ -47,11 +47,10 @@ Check that the mod link is alive, write a one to two sentence description of it,
 * Corrections- specifically emendations rather than changes
 * Tweaks - anything that modifies existing content, be it from vanilla or other mods 
 * Graphics
-* AI scripts
 * Portraits
 * Sound
 * UI - skins and changes for the user interface
-
+* AI scripts
 * Localisation - links to national fansites and/or translated mod lists (mod localisation status may be denoted by TBD symbol in its entry)
 
 # F.A.Q.
