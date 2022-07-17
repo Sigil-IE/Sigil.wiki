@@ -19,7 +19,9 @@ Provide a simple overview of the install order of mods and conflict resolution b
 
 * **Applications to manage automatic installation of multiple mods**: [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) (currently active, have to manually organise mods) , [BWS](https://github.com/BigWorldSetup/BigWorldSetup) (archived, contains mod groups in Game.ini files)
 
-* **Reports of successful installs of multiple mods**: [EET by Cahir](https://www.gibberlings3.net/forums/topic/31281-cahirs-eet-epic-run-mod-order-help-request/), [EET by Caedwyr](https://www.gibberlings3.net/forums/topic/31370-back-for-another-playthrough/), [EET by 4udr4n](https://www.gibberlings3.net/forums/topic/31340-4udr4ns-eet-pi-multi-install/), [BG2EE by subtedoctor](https://www.gibberlings3.net/forums/topic/31345-yet-another-thread-about-a-big-bg2ee-install/) _contributions welcome_
+* **Reports of successful installs of multiple mods**:
+  * [Repository of user-submitted WeiDU logs for Baldurs Gate: Enhanced Edition, Baldur's Gate II: Enhanced Edition, and Enhanced Edition Trilogy (EET) by morpheus562](https://github.com/morpheus562/Baldurs-Gate-Install-Order-List-Repository)
+  * Forum threads: [EET by Cahir](https://www.gibberlings3.net/forums/topic/31281-cahirs-eet-epic-run-mod-order-help-request/), [EET by Caedwyr](https://www.gibberlings3.net/forums/topic/31370-back-for-another-playthrough/), [EET by 4udr4n](https://www.gibberlings3.net/forums/topic/31340-4udr4ns-eet-pi-multi-install/), [BG2EE by subtedoctor](https://www.gibberlings3.net/forums/topic/31345-yet-another-thread-about-a-big-bg2ee-install/) _contributions welcome_
 
 # Methodology
 Step-by-step guide yet to be written, but basically just edit the README.md and create a pull request, see example of [Awesome lists](https://github.com/sindresorhus/awesome)
@@ -32,7 +34,7 @@ Check that the mod link is alive and match the template below, omitting alternat
 ```
 
 ### The current list of mod categories
-* Tools - things that are needed for mod functionality
+* Tools - things that are needed for mod functionality or serve as conveniences for some technical aspect
 * Big Mods - contain multitudes, conflict lots
 * NPCs - anything that adds a new companion 
 * NPC extensions - modifications to existing companions
@@ -52,6 +54,6 @@ Check that the mod link is alive and match the template below, omitting alternat
 * Localisation - links to national fansites and/or translated mod lists (mod localisation status may be denoted by TBD symbol in its entry)
 
 # F.A.Q.
-**Can I use this list to create my own (e.g. as part of creating an install order) to my own preference?** By all means, though it would be nice if any general information (e.g. current mod links if some turned out to be broken) was also added back into this list.
+**Can I use this list to create my own (e.g., as part of creating an install order) to my own preference?** By all means, though it would be nice if any general information (e.g., current mod links if some turned out to be broken) was also added back into this list.
 
 **Why isn't [EE/EET MOD INSTALL TOOL](https://github.com/EE-Mod-Setup/EE-Mod-Setup) included as an option for multiple mod installation?** It contains specialised versions of mods that are unsupported by their authors.
