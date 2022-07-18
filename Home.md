@@ -20,7 +20,7 @@ Provide a simple overview of the install order of mods and conflict resolution b
 * **Applications to manage automatic installation of multiple mods**: [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) (currently active, have to manually organise mods) , [BWS](https://github.com/BigWorldSetup/BigWorldSetup) (archived, contains mod groups in Game.ini files)
 
 * **Reports of successful installs of multiple mods**:
-  * [Repository of user-submitted WeiDU logs for Baldurs Gate: Enhanced Edition, Baldur's Gate II: Enhanced Edition, and Enhanced Edition Trilogy (EET) by morpheus562](https://github.com/morpheus562/Baldurs-Gate-Install-Order-List-Repository)
+  * [Repository of user-submitted WeiDU logs for Baldurs Gate: Enhanced Edition, Baldur's Gate II: Enhanced Edition, and Enhanced Edition Trilogy (EET) by morpheus562](https://github.com/morpheus562/Baldurs-Gate-Install-Order-List-Repository) Note that a [WeiDU log may be turned into a Project Infinity sorting order.](https://github.com/ALIENQuake/ProjectInfinity/wiki/Converting-weidu.log-file-into-sorting-order-data)
   * Forum threads: [EET by Cahir](https://www.gibberlings3.net/forums/topic/31281-cahirs-eet-epic-run-mod-order-help-request/), [EET by Caedwyr](https://www.gibberlings3.net/forums/topic/31370-back-for-another-playthrough/), [EET by 4udr4n](https://www.gibberlings3.net/forums/topic/31340-4udr4ns-eet-pi-multi-install/), [BG2EE by subtedoctor](https://www.gibberlings3.net/forums/topic/31345-yet-another-thread-about-a-big-bg2ee-install/) _contributions welcome_
 
 # Methodology
