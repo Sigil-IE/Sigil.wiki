@@ -17,7 +17,7 @@ Collate and organise every mod for IE games in existence in a single place using
 #### Possible future scope expansion
 Provide a simple overview of the install order of mods and conflict resolution between them.
 
-* **Applications to manage automatic installation of multiple mods**: [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) (currently active, have to manually organise mods) , [BWS](https://github.com/BigWorldSetup/BigWorldSetup) (archived, contains mod groups in Game.ini files)
+* **Applications to manage automatic installation of multiple mods**: [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) (Currently active, have to manually organise mods. Starting with version 0.10, older mods may require manually moving the .tp2 file from alongside the mod's setup .exe to inside the mod's folder.) , [BWS](https://github.com/BigWorldSetup/BigWorldSetup) (archived, contains mod groups in Game.ini files)
 
 * **Reports of successful installs of multiple mods**:
   * [Repository of user-submitted WeiDU logs for Baldurs Gate: Enhanced Edition, Baldur's Gate II: Enhanced Edition, and Enhanced Edition Trilogy (EET) by morpheus562](https://github.com/morpheus562/Baldurs-Gate-Install-Order-List-Repository) Note that a [WeiDU log may also be turned into a Project Infinity sorting order](https://github.com/ALIENQuake/ProjectInfinity/wiki/Converting-weidu.log-file-into-sorting-order-data), not just directly imported.
