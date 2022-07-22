@@ -26,14 +26,7 @@ Provide a simple overview of the install order of mods and conflict resolution b
   * Forum threads: [EET by Cahir](https://www.gibberlings3.net/forums/topic/31281-cahirs-eet-epic-run-mod-order-help-request/), [EET by Caedwyr](https://www.gibberlings3.net/forums/topic/31370-back-for-another-playthrough/), [EET by 4udr4n](https://www.gibberlings3.net/forums/topic/31340-4udr4ns-eet-pi-multi-install/), [BG2EE by subtedoctor](https://www.gibberlings3.net/forums/topic/31345-yet-another-thread-about-a-big-bg2ee-install/) _contributions welcome_
 
 # Methodology
-Step-by-step guide yet to be written, but basically just edit the README.md and create a pull request, see example of [Awesome lists](https://github.com/sindresorhus/awesome)
-
-### Adding a new mod
-Check that the mod link is alive and match the template below, omitting alternative download locations or forums or sites as needed. Underscores are purely for ease of selection, Title Case is prescriptive. Write a one to two sentence description yourself if the one provided by the mod author is too long. The description should be light on adjectives and heavy on quantifiers. Place the mod in an appropriate game and category (may add to multiple, but try for as few as possible). The category may be carried over from BWS if in doubt.
- 
-```markdown
-* [Mod_Name](main_direct_download_link) [(Short_Name_For_Alternative_Download_Location)](alternative_direct_download link) by **Author_Name** *Description_of_the_mod* [Forum](link_to_the_mod's_forum_page) [Site](link_to_the_discussion_of_the_mod) `technical_information_such_as_EET_compatibility`
-```
+Read the contributor guide at the top of the list, edit the README.md and create a pull request. See example of [Awesome lists](https://github.com/sindresorhus/awesome)
 
 ### The current list of mod categories
 * Tools - things that are needed for mod functionality or serve as conveniences for some technical aspect
