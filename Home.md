@@ -18,7 +18,8 @@ Collate and organise every mod for IE games in existence in a single place using
 Provide a simple overview of the install order of mods and conflict resolution between them.
 
 * **Applications to manage automatic installation of multiple mods**:
-  * [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) Currently active, have to manually organise mods. Starting with version 0.10, older mods may require manually moving the .tp2 file from alongside the mod's setup .exe to inside the mod's folder. As of 0.10, may have to be refreshed multiple times to pick up all the mods (odd refreshes don't work, even ones do).
+  * [Project Infinity](https://forums.beamdog.com/discussion/74335/project-infinity-mod-manager-for-baldurs-gate-icewind-dale-planescape-torment-and-eet) Currently active, have to manually organise mods.
+    * As of version 0.10.0, older mods may require manually moving the .tp2 file from alongside the mod's setup .exe to inside the mod's folder and the mod list may have to be refreshed multiple times to pick up all the mods (odd refreshes don't work, even ones do).
   * [BWS](https://github.com/BigWorldSetup/BigWorldSetup) Archived automatic installer, contains mod groups in Game.ini files.
 
 * **Reports of successful installs of multiple mods**:
